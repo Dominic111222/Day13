@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+    <h2>Todo App</h2>
+
+    <input type="text" id="todo-input" placeholder="Enter task">
+
+    <!-- error message -->
+    <p id="error-msg"></p>
+
+    <input type="number" id="hours-input" placeholder="Hours">
+
+    <div>
+        <label>
+            <input type="radio" name="priority" value="urgent"> Urgent
+        </label>
+        <label>
+            <input type="radio" name="priority" value="normal" checked> Normal
+        </label>
+    </div>
+
+    <button onclick="addTodo()">Add</button>
+    <button onclick="toggleSort()">Sort By</button>
+
+    <ul id="todo-list"></ul>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
